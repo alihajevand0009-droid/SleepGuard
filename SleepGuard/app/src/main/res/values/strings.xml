@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SleepGuard</string>
+    <string name="admin_description">اجازه می‌دهد SleepGuard در صورت تشخیص بی‌تحرکی، صفحه را قفل کند.</string>
+    <string name="accessibility_description">برای تشخیص تعامل و بی‌تحرکی کاربر استفاده می‌شود. محتوای صفحه خوانده یا ذخیره نمی‌شود.</string>
+</resources>
